@@ -1,8 +1,8 @@
 # IUIS Student Access Module Redesign
  
 **Course:** CIT-206 – Platform Technologies
-**Institution:** West Visayas State University (WVSU)
-**Project Type:** Group Project – UI/UX Redesign
+**School:** West Visayas State University 
+**Final Project:** Group Project – UI/UX Redesign
  
 ---
 
